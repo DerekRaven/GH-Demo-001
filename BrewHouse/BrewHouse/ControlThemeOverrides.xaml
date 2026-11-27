@@ -16,11 +16,11 @@
              OnSurface foreground, unselected = OnSurfaceMedium — OnSurface @ 64%) resolved from
              ThemeColors. -->
         <ResourceDictionary x:Key="Light">
-            <SolidColorBrush x:Key="NavigationViewSelectionIndicatorForeground" Color="#4A2810" />
+            <SolidColorBrush x:Key="NavigationViewSelectionIndicatorForeground" Color="#B83A10" />
         </ResourceDictionary>
 
         <ResourceDictionary x:Key="Default">
-            <SolidColorBrush x:Key="NavigationViewSelectionIndicatorForeground" Color="#E6AE6E" />
+            <SolidColorBrush x:Key="NavigationViewSelectionIndicatorForeground" Color="#FF8A5C" />
         </ResourceDictionary>
 
     </ResourceDictionary.ThemeDictionaries>

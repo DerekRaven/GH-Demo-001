@@ -26,10 +26,10 @@
   <!-- Order-status pill containers: bright background + legible on-colour, read on light + dark -->
   <SolidColorBrush x:Key="BrewStatusReadyContainerBrush" Color="#3FB368" />
   <SolidColorBrush x:Key="BrewStatusReadyOnContainerBrush" Color="#0C3A1E" />
-  <SolidColorBrush x:Key="BrewStatusPreparingContainerBrush" Color="#F0A23C" />
-  <SolidColorBrush x:Key="BrewStatusPreparingOnContainerBrush" Color="#4A2A08" />
-  <SolidColorBrush x:Key="BrewStatusCompletedContainerBrush" Color="#A99A88" />
-  <SolidColorBrush x:Key="BrewStatusCompletedOnContainerBrush" Color="#33291F" />
+  <SolidColorBrush x:Key="BrewStatusPreparingContainerBrush" Color="#F59A23" />
+  <SolidColorBrush x:Key="BrewStatusPreparingOnContainerBrush" Color="#4A2208" />
+  <SolidColorBrush x:Key="BrewStatusCompletedContainerBrush" Color="#A89893" />
+  <SolidColorBrush x:Key="BrewStatusCompletedOnContainerBrush" Color="#2B1F1C" />
 
   <!-- 'Ready' status dot (used by the Cart's ready note) -->
   <SolidColorBrush x:Key="BrewStatusReadyBrush" Color="#3FA34D" />

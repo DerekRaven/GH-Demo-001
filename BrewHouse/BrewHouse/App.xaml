@@ -23,9 +23,9 @@
         -->
         <utus:SimpleToolkitTheme>
           <utus:SimpleToolkitTheme.Colors>
-            <ut:ThemeColors PrimarySeed="#4A2810"
-                            SecondarySeed="#8C5A28"
-                            TertiarySeed="#6F4A2A"
+            <ut:ThemeColors PrimarySeed="#B83A10"
+                            SecondarySeed="#5E4640"
+                            TertiarySeed="#E8860C"
                             OverrideSource="ms-appx:///ColorOverrides.xaml" />
           </utus:SimpleToolkitTheme.Colors>
         </utus:SimpleToolkitTheme>
